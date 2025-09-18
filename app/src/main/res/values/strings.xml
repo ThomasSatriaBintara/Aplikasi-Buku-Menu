@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">AplikasiBukuMenu</string>
+
+    <string name="food_name">Nama Makanan</string>
+    <string name="description">Deskripsi</string>
+
+    <string name="title">Nama Makanan</string>
+    <string name="place">Makanan Asli Jepang</string>
+    <string name="ingredient">Bahan Utama</string>
+    <string name="bagikan">Share</string>
+
+    <string name="about">About</string>
+    <string name="nama">Thomas Satria Bintara</string>
+    <string name="email">thomassatriabintara31@gmail.com</string>
+
+    <string-array name="data_name">
+        <item>Sushi Sashimi</item>
+        <item>Sushi Maguro</item>
+        <item>Sushi Kanimayo Lava Roll</item>
+        <item>Sushi Tower Roll</item>
+        <item>Sushi Volcano Roll</item>
+        <item>Sushi Chuka Idako</item>
+        <item>Sushi Mango Salad</item>
+        <item>Spicy Ten Don</item>
+        <item>Ramen Spicy Miso Niku</item>
+        <item>Strawberry Chuox</item>
+    </string-array>
+
+    <string-array name="data_description">
+        <item>Sushi secara harfiah berarti "nasi yang dicampur cuka". Jadi, ciri khas sushi adalah adanya nasi yang telah dicampur dengan cuka beras. Nasi ini kemudian bisa dibentuk menjadi berbagai macam, Sashimi adalah irisan tipis daging mentah, biasanya ikan. Jadi, perbedaan utama dengan sushi adalah tidak adanya nasi. Ikan yang sering digunakan untuk sashimi antara lain tuna, salmon, ikan putih, dan cumi-cumi. Sushi Sashimi merupakan perpaduan antara nasi dan ikan mentah yang cara makannya menggunakan sumpit diberi sedikit kecap asin dan wasabi.</item>
+        <item>Sushi maguro adalah jenis sushi yang menggunakan ikan tuna (maguro dalam bahasa Jepang) sebagai bahan utamanya. Tuna merupakan salah satu jenis ikan yang paling populer digunakan dalam pembuatan sushi karena dagingnya yang lezat, teksturnya yang kenyal, dan kandungan lemaknya yang bervariasi memberikan rasa yang unik pada setiap bagiannya.</item>
+        <item>Sushi Kanimayo Lava Roll adalah salah satu jenis sushi modern yang sangat populer, terutama di Indonesia. Nama "lava" dalam sushi ini merujuk pada bagian tengah sushi yang biasanya berisi saus atau bahan lain yang lembut dan meleleh saat digigit, memberikan sensasi seperti lava yang mengalir.</item>
+        <item>Sushi Tower Roll adalah sebuah presentasi unik dan menarik dari berbagai jenis sushi yang disusun sedemikian rupa hingga menyerupai sebuah menara. Bayangkan saja, berbagai macam gulungan sushi (maki), nigiri (sushi dengan nasi yang dibentuk oval), dan mungkin beberapa jenis sushi lainnya disusun bertingkat-tingkat dalam sebuah wadah atau piring khusus.</item>
+        <item>Sushi Volcano Roll adalah sebuah inovasi menarik dalam dunia sushi yang menggabungkan tampilan yang dramatis dengan cita rasa yang lezat. Nama "volcano" atau "gunung berapi" diberikan karena bentuk sushi ini yang menyerupai gunung berapi mini, dengan bagian tengah yang membulat dan seolah-olah akan "meletus" ketika digigit.</item>
+        <item>Sushi Chuka Idako adalah salah satu jenis sushi yang menggunakan bahan utama chika idako atau baby octopus yang telah dimasak dan dibumbui. Chuka idako sendiri memiliki tekstur yang kenyal dan rasa yang gurih, sehingga menjadikannya bahan yang populer dalam berbagai hidangan Jepang, termasuk sushi.</item>
+        <item>Sushi Mango Salad merupakan sebuah inovasi menarik dalam dunia sushi yang menggabungkan kesegaran buah mangga dengan cita rasa khas sushi. Kombinasi ini menghasilkan hidangan yang unik, menyegarkan, dan cocok bagi mereka yang menyukai perpaduan rasa manis dan gurih.</item>
+        <item>Spicy Ten Don adalah sebuah variasi dari hidangan Jepang yang populer, ten don. "Ten" berarti tempura, sedangkan "don" berarti nasi dalam mangkuk. Jadi, secara harfiah, spicy ten don berarti nasi dengan tempura pedas. Spicy ten don adalah pilihan yang tepat bagi kamu yang menyukai makanan pedas dan ingin mencoba variasi baru dari hidangan Jepang. Kombinasi antara tempura yang renyah dan saus pedas yang menggugah selera membuat hidangan ini sangat menarik untuk dicoba.</item>
+        <item>Ramen Spicy Miso Niku adalah hidangan ramen yang kaya akan rasa dan memiliki tingkat kepedasan yang bisa disesuaikan. Dalam bahasa sederhana, ini adalah semangkuk ramen panas dengan kuah miso pedas yang gurih, dilengkapi dengan potongan daging (niku) yang lembut. Ramen spicy miso niku semakin populer dan mudah ditemukan di restoran ramen, terutama yang menyajikan menu-menu ramen otentik. </item>
+        <item>Strawberry Choux adalah pastry lezat yang menggabungkan kelembutan pastry choux dengan kesegaran buah stroberi. Choux sendiri adalah pastry ringan yang dibuat dari adonan sederhana berupa tepung, telur, air, dan mentega. Ketika dipanggang, adonan ini mengembang dan menciptakan rongga di dalamnya, sehingga bisa diisi dengan berbagai macam krim atau selai.</item>
+    </string-array>
+
+    <integer-array name="data_photo">
+        <item>@drawable/sushi_sashimi</item>
+        <item>@drawable/sushi_maguro</item>
+        <item>@drawable/sushi_kanimayo_lava_roll</item>
+        <item>@drawable/sushi_tower_roll</item>
+        <item>@drawable/sushi_volcano_roll</item>
+        <item>@drawable/sushi_chuka_idako</item>
+        <item>@drawable/sushi_mango_salad</item>
+        <item>@drawable/spicy_ten_don</item>
+        <item>@drawable/ramen_spicy_miso_niku</item>
+        <item>@drawable/strawberry_chuox</item>
+    </integer-array>
+
+    <string-array name="data_place">
+        <item>Jepang</item>
+        <item>Sushi Maguro</item>
+        <item>Sushi Kanimayo Lava Roll</item>
+        <item>Sushi Tower Roll</item>
+        <item>Sushi Volcano Roll</item>
+        <item>Sushi Chuka Idako</item>
+        <item>Sushi Mango Salad</item>
+        <item>Spicy Ten Don</item>
+        <item>Ramen Spicy Miso Niku</item>
+        <item>Strawberry Chuox</item>
+    </string-array>
+
+    <string-array name="data_ingredient">
+        <item>Bahan Utama</item>
+        <item>Sushi Maguro</item>
+        <item>Sushi Kanimayo Lava Roll</item>
+        <item>Sushi Tower Roll</item>
+        <item>Sushi Volcano Roll</item>
+        <item>Sushi Chuka Idako</item>
+        <item>Sushi Mango Salad</item>
+        <item>Spicy Ten Don</item>
+        <item>Ramen Spicy Miso Niku</item>
+        <item>Strawberry Chuox</item>
+    </string-array>
+
+</resources>
